@@ -27,6 +27,8 @@ The simulation comprehensively covers:
 
 ## 📊 Key Findings
 
+![UrbanNest Dashboard](outputs/urbanest_dashboard.png)
+
 * **Annual Admin Savings (50%)**: ₹12.50 Lakhs
 * **Annual Late Payment Savings (60%)**: ₹5.04 Lakhs
 * **Opportunity Cost Recovered**: ₹0.13 Lakhs
